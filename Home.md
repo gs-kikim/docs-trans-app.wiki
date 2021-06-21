@@ -16,7 +16,7 @@ Settings file content example:
 
 ```.json
 {
-  "target_dir":"D:\\{language_convert_dir}",
+  "target_dir":"{language_convert_dir}",
   "source_lang": "ko",
   "target_lang": "en",
   "service_name": "Google_v2",
